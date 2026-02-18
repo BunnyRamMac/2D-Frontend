@@ -1,0 +1,1 @@
+input[type=checkbox].svelte-1hq3r7a{position:relative}input[type=checkbox].svelte-1hq3r7a:before{content:"";position:absolute;width:20px;height:20px;border-radius:50%;background:#fff;top:2px;left:2px;transition:transform .2s}input[type=checkbox].svelte-1hq3r7a:checked:before{transform:translate(24px)}

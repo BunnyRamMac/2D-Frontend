@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle with Gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6366F1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <circle cx="32" cy="32" r="32" fill="url(#bgGradient)"/>
+  
+  <!-- "2" Shape -->
+  <path d="M 18 20 L 30 20 Q 34 20 34 24 L 34 28 Q 34 32 30 32 L 22 32 L 22 36 L 34 36 L 34 40 L 18 40 L 18 32 Q 18 28 22 28 L 30 28 L 30 24 L 18 24 Z" 
+        fill="white" stroke="none"/>
+  
+  <!-- "d" Shape -->
+  <path d="M 40 20 L 44 20 L 44 40 L 40 40 L 40 32 L 48 32 Q 52 32 52 28 L 52 24 Q 52 20 48 20 L 40 20 M 44 24 L 48 24 L 48 28 L 44 28 Z" 
+        fill="white" stroke="none"/>
+  
+  <!-- Accent Checkmark -->
+  <path d="M 50 46 L 54 50 L 60 44" 
+        stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

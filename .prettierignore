@@ -1,0 +1,8 @@
+.svelte-kit
+.vercel
+build
+dist
+node_modules
+
+vite.config.js.timestamp-*.mjs
+vite.config.ts.timestamp-*.mjs

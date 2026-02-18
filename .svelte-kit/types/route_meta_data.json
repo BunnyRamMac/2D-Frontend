@@ -1,0 +1,16 @@
+{
+	"/": [],
+	"/app": [],
+	"/app/analytics": [],
+	"/app/calendar": [],
+	"/app/dashboard": [],
+	"/app/settings": [],
+	"/app/tasks": [],
+	"/auth/login": [],
+	"/auth/signup": [],
+	"/auth/verify-otp": [],
+	"/features": [],
+	"/features/[slug]": [],
+	"/onboarding/language": [],
+	"/onboarding/role": []
+}

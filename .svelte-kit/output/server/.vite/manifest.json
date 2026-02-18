@@ -1,0 +1,481 @@
+{
+  "../node_modules/@sveltejs/kit/src/runtime/app/server/remote/index.js": {
+    "file": "remote-entry.js",
+    "name": "remote-entry",
+    "src": "../node_modules/@sveltejs/kit/src/runtime/app/server/remote/index.js",
+    "isEntry": true,
+    "imports": [
+      "_shared.js",
+      "_false.js",
+      "_environment.js"
+    ]
+  },
+  "../node_modules/@sveltejs/kit/src/runtime/server/index.js": {
+    "file": "index.js",
+    "name": "index",
+    "src": "../node_modules/@sveltejs/kit/src/runtime/server/index.js",
+    "isEntry": true,
+    "imports": [
+      "_false.js",
+      "_environment.js",
+      "_shared.js",
+      "_exports.js",
+      "_utils.js",
+      "_index.js",
+      "_internal.js"
+    ]
+  },
+  ".svelte-kit/generated/server/internal.js": {
+    "file": "internal.js",
+    "name": "internal",
+    "src": ".svelte-kit/generated/server/internal.js",
+    "isEntry": true,
+    "imports": [
+      "_root.js",
+      "_environment.js",
+      "_internal.js"
+    ]
+  },
+  "_Button.js": {
+    "file": "chunks/Button.js",
+    "name": "Button",
+    "imports": [
+      "_index2.js"
+    ]
+  },
+  "_Icon.js": {
+    "file": "chunks/Icon.js",
+    "name": "Icon",
+    "imports": [
+      "_index2.js"
+    ]
+  },
+  "_Input.js": {
+    "file": "chunks/Input.js",
+    "name": "Input",
+    "imports": [
+      "_index2.js"
+    ],
+    "css": [
+      "_app/immutable/assets/Input.DX2dzKDF.css"
+    ]
+  },
+  "_Input.svelte_svelte_type_style_lang.js": {
+    "file": "_app/immutable/assets/Input.DX2dzKDF.css",
+    "src": "_Input.svelte_svelte_type_style_lang.js"
+  },
+  "_QuickAdd.js": {
+    "file": "chunks/QuickAdd.js",
+    "name": "QuickAdd",
+    "imports": [
+      "_index2.js",
+      "_tasks.js",
+      "_toast.js",
+      "_Button.js",
+      "_sparkles.js",
+      "_Icon.js"
+    ]
+  },
+  "_TaskCard.js": {
+    "file": "chunks/TaskCard.js",
+    "name": "TaskCard",
+    "imports": [
+      "_index2.js",
+      "_tasks.js",
+      "_toast.js",
+      "_circle-check-big.js",
+      "_Icon.js",
+      "_clock.js"
+    ],
+    "css": [
+      "_app/immutable/assets/TaskCard.DquRKu9P.css"
+    ]
+  },
+  "_api.js": {
+    "file": "chunks/api.js",
+    "name": "api"
+  },
+  "_auth.js": {
+    "file": "chunks/auth.js",
+    "name": "auth",
+    "imports": [
+      "_index.js",
+      "_exports.js",
+      "_utils.js",
+      "_root.js",
+      "_state.svelte.js",
+      "_api.js"
+    ]
+  },
+  "_circle-check-big.js": {
+    "file": "chunks/circle-check-big.js",
+    "name": "circle-check-big",
+    "imports": [
+      "_index2.js",
+      "_Icon.js"
+    ]
+  },
+  "_clock.js": {
+    "file": "chunks/clock.js",
+    "name": "clock",
+    "imports": [
+      "_index2.js",
+      "_Icon.js"
+    ]
+  },
+  "_environment.js": {
+    "file": "chunks/environment.js",
+    "name": "environment"
+  },
+  "_exports.js": {
+    "file": "chunks/exports.js",
+    "name": "exports"
+  },
+  "_false.js": {
+    "file": "chunks/false.js",
+    "name": "false"
+  },
+  "_feature-pages.js": {
+    "file": "chunks/feature-pages.js",
+    "name": "feature-pages"
+  },
+  "_index.js": {
+    "file": "chunks/index.js",
+    "name": "index",
+    "imports": [
+      "_index2.js"
+    ]
+  },
+  "_index2.js": {
+    "file": "chunks/index2.js",
+    "name": "index",
+    "imports": [
+      "_false.js"
+    ]
+  },
+  "_internal.js": {
+    "file": "chunks/internal.js",
+    "name": "internal",
+    "imports": [
+      "_root.js",
+      "_environment.js"
+    ]
+  },
+  "_root.js": {
+    "file": "chunks/root.js",
+    "name": "root",
+    "imports": [
+      "_index2.js"
+    ]
+  },
+  "_settings.js": {
+    "file": "chunks/settings.js",
+    "name": "settings",
+    "imports": [
+      "_index.js"
+    ]
+  },
+  "_shared.js": {
+    "file": "chunks/shared.js",
+    "name": "shared",
+    "imports": [
+      "_utils.js"
+    ]
+  },
+  "_sparkles.js": {
+    "file": "chunks/sparkles.js",
+    "name": "sparkles",
+    "imports": [
+      "_index2.js",
+      "_Icon.js"
+    ]
+  },
+  "_state.svelte.js": {
+    "file": "chunks/state.svelte.js",
+    "name": "state.svelte",
+    "imports": [
+      "_index2.js",
+      "_exports.js",
+      "_root.js"
+    ]
+  },
+  "_tasks.js": {
+    "file": "chunks/tasks.js",
+    "name": "tasks",
+    "imports": [
+      "_index.js",
+      "_api.js"
+    ]
+  },
+  "_toast.js": {
+    "file": "chunks/toast.js",
+    "name": "toast",
+    "imports": [
+      "_index.js"
+    ]
+  },
+  "_trending-up.js": {
+    "file": "chunks/trending-up.js",
+    "name": "trending-up",
+    "imports": [
+      "_index2.js",
+      "_Icon.js"
+    ]
+  },
+  "_utils.js": {
+    "file": "chunks/utils.js",
+    "name": "utils"
+  },
+  "src/routes/+error.svelte": {
+    "file": "entries/pages/_error.svelte.js",
+    "name": "entries/pages/_error.svelte",
+    "src": "src/routes/+error.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_exports.js",
+      "_utils.js",
+      "_root.js",
+      "_state.svelte.js",
+      "_Button.js"
+    ]
+  },
+  "src/routes/+layout.svelte": {
+    "file": "entries/pages/_layout.svelte.js",
+    "name": "entries/pages/_layout.svelte",
+    "src": "src/routes/+layout.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_auth.js",
+      "_settings.js",
+      "_toast.js",
+      "_Icon.js",
+      "_circle-check-big.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_layout.CoOiXB9-.css"
+    ]
+  },
+  "src/routes/+page.svelte": {
+    "file": "entries/pages/_page.svelte.js",
+    "name": "entries/pages/_page.svelte",
+    "src": "src/routes/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_exports.js",
+      "_utils.js",
+      "_root.js",
+      "_state.svelte.js",
+      "_auth.js",
+      "_feature-pages.js",
+      "_sparkles.js",
+      "_Icon.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.w5gOVdf_.css"
+    ]
+  },
+  "src/routes/app/+layout.svelte": {
+    "file": "entries/pages/app/_layout.svelte.js",
+    "name": "entries/pages/app/_layout.svelte",
+    "src": "src/routes/app/+layout.svelte",
+    "isEntry": true,
+    "imports": [
+      "_exports.js",
+      "_utils.js",
+      "_root.js",
+      "_state.svelte.js",
+      "_auth.js",
+      "_tasks.js",
+      "_settings.js",
+      "_index2.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_layout.8-RMSObR.css"
+    ]
+  },
+  "src/routes/app/analytics/+page.svelte": {
+    "file": "entries/pages/app/analytics/_page.svelte.js",
+    "name": "entries/pages/app/analytics/_page.svelte",
+    "src": "src/routes/app/analytics/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_tasks.js",
+      "_trending-up.js",
+      "_circle-check-big.js",
+      "_Icon.js",
+      "_clock.js"
+    ]
+  },
+  "src/routes/app/calendar/+page.svelte": {
+    "file": "entries/pages/app/calendar/_page.svelte.js",
+    "name": "entries/pages/app/calendar/_page.svelte",
+    "src": "src/routes/app/calendar/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_tasks.js",
+      "_TaskCard.js",
+      "_Icon.js"
+    ]
+  },
+  "src/routes/app/dashboard/+page.svelte": {
+    "file": "entries/pages/app/dashboard/_page.svelte.js",
+    "name": "entries/pages/app/dashboard/_page.svelte",
+    "src": "src/routes/app/dashboard/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_tasks.js",
+      "_auth.js",
+      "_QuickAdd.js",
+      "_TaskCard.js",
+      "_circle-check-big.js",
+      "_Icon.js",
+      "_trending-up.js"
+    ]
+  },
+  "src/routes/app/settings/+page.svelte": {
+    "file": "entries/pages/app/settings/_page.svelte.js",
+    "name": "entries/pages/app/settings/_page.svelte",
+    "src": "src/routes/app/settings/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_auth.js",
+      "_settings.js",
+      "_toast.js",
+      "_Button.js",
+      "_Icon.js",
+      "_sparkles.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.B8CvYV9L.css",
+      "_app/immutable/assets/Input.DX2dzKDF.css"
+    ]
+  },
+  "src/routes/app/tasks/+page.svelte": {
+    "file": "entries/pages/app/tasks/_page.svelte.js",
+    "name": "entries/pages/app/tasks/_page.svelte",
+    "src": "src/routes/app/tasks/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_tasks.js",
+      "_QuickAdd.js",
+      "_TaskCard.js",
+      "_toast.js",
+      "_Input.js",
+      "_Button.js"
+    ]
+  },
+  "src/routes/auth/login/+page.svelte": {
+    "file": "entries/pages/auth/login/_page.svelte.js",
+    "name": "entries/pages/auth/login/_page.svelte",
+    "src": "src/routes/auth/login/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_auth.js",
+      "_toast.js",
+      "_Input.js",
+      "_Button.js"
+    ]
+  },
+  "src/routes/auth/signup/+page.svelte": {
+    "file": "entries/pages/auth/signup/_page.svelte.js",
+    "name": "entries/pages/auth/signup/_page.svelte",
+    "src": "src/routes/auth/signup/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_auth.js",
+      "_toast.js",
+      "_Input.js",
+      "_Button.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.YAYAvoLz.css"
+    ]
+  },
+  "src/routes/auth/verify-otp/+page.svelte": {
+    "file": "entries/pages/auth/verify-otp/_page.svelte.js",
+    "name": "entries/pages/auth/verify-otp/_page.svelte",
+    "src": "src/routes/auth/verify-otp/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_auth.js",
+      "_toast.js",
+      "_exports.js",
+      "_utils.js",
+      "_root.js",
+      "_state.svelte.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.qtwp27M_.css"
+    ]
+  },
+  "src/routes/features/+page.svelte": {
+    "file": "entries/pages/features/_page.svelte.js",
+    "name": "entries/pages/features/_page.svelte",
+    "src": "src/routes/features/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_feature-pages.js",
+      "_sparkles.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.DxIUhQ6s.css"
+    ]
+  },
+  "src/routes/features/[slug]/+page.svelte": {
+    "file": "entries/pages/features/_slug_/_page.svelte.js",
+    "name": "entries/pages/features/_slug_/_page.svelte",
+    "src": "src/routes/features/[slug]/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_feature-pages.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page.D3NWz4jb.css"
+    ]
+  },
+  "src/routes/onboarding/language/+page.svelte": {
+    "file": "entries/pages/onboarding/language/_page.svelte.js",
+    "name": "entries/pages/onboarding/language/_page.svelte",
+    "src": "src/routes/onboarding/language/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_exports.js",
+      "_utils.js",
+      "_root.js",
+      "_state.svelte.js",
+      "_settings.js",
+      "_toast.js",
+      "_Button.js"
+    ]
+  },
+  "src/routes/onboarding/role/+page.svelte": {
+    "file": "entries/pages/onboarding/role/_page.svelte.js",
+    "name": "entries/pages/onboarding/role/_page.svelte",
+    "src": "src/routes/onboarding/role/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index2.js",
+      "_exports.js",
+      "_utils.js",
+      "_root.js",
+      "_state.svelte.js",
+      "_auth.js",
+      "_toast.js",
+      "_Button.js"
+    ]
+  }
+}
